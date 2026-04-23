@@ -1,0 +1,10 @@
+node_modules
+dist
+client/node_modules
+client/dist
+server/node_modules
+.DS_Store
+.env
+.env.local
+.vite
+
